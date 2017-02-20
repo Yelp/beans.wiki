@@ -1,4 +1,4 @@
-[[https://github.com/Yelp/beans/yelp-beans.png|alt=beans]]
+[[https://github.com/Yelp/beans/blob/update_readme/yelp-beans.png|alt=beans]]
 
 # What is Beans?
 Beans is a tool to help employees connect with each other at work. Every week it helps match and schedule a short 30-minute 1:1 meeting for two employees at your company.
