@@ -1,15 +1,28 @@
-## Google App Engine Setup
+# Google App Engine Setup
 
- 1. Head over to [SDK Download](https://cloud.google.com/sdk/docs/)
- 2. Complete the optional steps 4
- 3. For step 6 run `gcloud components install app-engine-python`
- 4. `git clone git@github.com:Yelp/beans.git`
- 3. Navigate to yelp-beans source
- 4. `make development`
- 5. `source venv/bin/activate`
-   * Using fish? `. venv/bin/activate.fish`
- 6. `make test`
- 7. `make serve`
+Yelp Beans runs on [Google App Engine](https://appengine.google.com/).  In order to install Yelp Beans you will need a Google account and the [Google App Engine SDK for Python](https://cloud.google.com/appengine/downloads).
 
-## SendGrid Setup
+We recommend installing this via Homebrew if you don't already have it:
+```
+$ brew install google-app-engine
+```
+
+## Create a new project
+
+Login to [Google Cloud Platform](https://console.cloud.google.com) and create a new project and give it a project name. Optionally you can specify a project id - a unique identifier for your project. If you don‘t specify a project id Google will create a random one for you. This id can not be changed once the project is created.
+
+## Development
+
+Before you can run Yelp Beans on your local machine head over to the [SDK Download](https://cloud.google.com/sdk/docs/). You can get it from Google directly or use your favorite package manager.  Additionally, you will want to complete the optional step 4 and for step 6 run `gcloud components install app-engine-python`.
+
+# Yelp Beans Setup
+
+## Development
+
+Go ahead and clone the repo (`git clone git@github.com:Yelp/beans.git`) and `cd beans`.  If you have installed the App Engine development dependencies above you will be able to run `make development`.  We use virtual environments for dependencies, so you will want to activate the environment with, `source venv/bin/activate` (Using fish? `. venv/bin/activate.fish`).
+* `make test`
+* `make serve`
+* navigate to localhost:8080/
+
+# SendGrid Setup
   1.  [SendGrid](https://sendgrid.com/)
