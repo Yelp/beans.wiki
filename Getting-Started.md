@@ -24,5 +24,11 @@ Go ahead and clone the repo (`git clone git@github.com:Yelp/beans.git`) and `cd 
 * `make serve`
 * navigate to localhost:8080/
 
+### Windows
+
+If you're developing on a windows machine, you likely don't have `make` installed.
+You can install [Cygwin](https://www.cygwin.com/) to get `make` (along with a whole suite of GNU tools and software), then the above instructions should work.
+See [#84](https://github.com/Yelp/beans/issues/84) for more details.
+
 # SendGrid Setup
   1.  [SendGrid](https://sendgrid.com/)
