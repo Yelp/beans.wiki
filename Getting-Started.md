@@ -20,7 +20,9 @@ Before you can run Yelp Beans on your local machine head over to the [SDK Downlo
 ## Development
 
 Go ahead and clone the repo (`git clone git@github.com:Yelp/beans.git`) and `cd beans`.  If you have installed the App Engine development dependencies above you will be able to run `make development`.  We use virtual environments for dependencies, so you will want to activate the environment with, `source venv/bin/activate` (Using fish? `. venv/bin/activate.fish`).
+ 
 * `make test`
+  * If you get "No module named google.appengine.ext”, then ```export PYTHONPATH="$PYTHONPATH:/usr/local/google_appengine"```-->[stackoverflow](http://stackoverflow.com/questions/15592379/google-app-engine-no-module-named-google-appengine-ext)
 * `make serve`
 * navigate to localhost:8080/
 
