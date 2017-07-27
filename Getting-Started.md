@@ -1,3 +1,7 @@
+# Dependencies
+
+Before continuing, go through the list of [Dependencies](https://github.com/Yelp/beans/#system-dependencies) and make sure they're installed on your machine.
+
 # Google App Engine Setup
 
 Yelp Beans runs on [Google App Engine](https://appengine.google.com/).  In order to install Yelp Beans you will need a Google account and the [Google App Engine SDK for Python](https://cloud.google.com/appengine/downloads).
