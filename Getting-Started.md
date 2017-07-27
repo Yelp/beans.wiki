@@ -40,3 +40,7 @@ See [#84](https://github.com/Yelp/beans/issues/84) for more details.
 
 # SendGrid Setup
   1.  [SendGrid](https://sendgrid.com/)
+
+# Setup my repo
+
+Next, see [[Contributing|Contributing]] to move on to coding...
