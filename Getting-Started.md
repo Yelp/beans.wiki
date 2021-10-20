@@ -15,7 +15,6 @@ Login to [Google Cloud Platform](https://console.cloud.google.com) and create a 
 
 * `git clone git@github.com:Yelp/beans.git`
 * `cd beans`
-* `make`
 
 [Setup Oauth](https://developers.google.com/identity/protocols/oauth2) for your APP and add the following credentials:
 Setting up configuration files:
@@ -39,6 +38,7 @@ Setting up configuration files:
 }
 ```
 
+* `make`
 * `make serve`
 * navigate to `localhost:8080/`
 
