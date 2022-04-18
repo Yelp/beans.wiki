@@ -1,7 +1,8 @@
 * [Google App-Engine](https://cloud.google.com/appengine/)
-* [Python2.7](https://www.python.org/download/releases/2.7/)
+* [Python3.8](https://docs.python.org/release/3.8.13/whatsnew/changelog.html)
 * [Flask](http://flask.pocoo.org/)
 * [SendGrid for emails](https://sendgrid.com/)
-* [Ndb data store](https://cloud.google.com/appengine/docs/python/ndb/)
-* [S3 integration](https://aws.amazon.com/s3/)
+* [PostgreSQL](https://www.postgresql.org/)
+* [Amazon S3](https://aws.amazon.com/s3/)
+
 * [Blossom algorithm](https://en.wikipedia.org/wiki/Blossom_algorithm)
