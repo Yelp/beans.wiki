@@ -2,7 +2,7 @@
 
 It is recommended that you use GitHub Codespaces to do development. This will utilizes a preconfigured development environment that has integration tests to ensure that all tests pass inside it and that you are able to run the development servers of the frontend and backed services. See [the GitHub codespaces docs](https://docs.github.com/en/codespaces/getting-started/quickstart) for how to get started with it.
 
-## Local development dependencies
+## Local development dependencies (if you are not using Codespaces)
 * Install [Node.js](https://nodejs.org/en/)
 * Install Python 3.8 [for mac users](https://stackoverflow.com/questions/60453261/how-to-default-python3-8-on-my-mac-using-homebrew)
 * Install virtualenv globally `pip install virtualenv`
